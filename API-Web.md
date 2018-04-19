@@ -1,4 +1,4 @@
-$cfdi=[
+``$cfdi=[
 "Serie"=> "R",
     "Currency"=> "MXN",
     "ExpeditionPlace"=> "78116",
@@ -55,5 +55,5 @@ $cfdi=[
     ]
   ]
 ];
-
+``
 $facturama->post('Cfdis', $cfdi);
