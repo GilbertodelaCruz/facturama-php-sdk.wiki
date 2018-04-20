@@ -57,3 +57,10 @@
 ];
 ``
 $facturama->post('Cfdis', $cfdi);
+
+
+
+
+
+`$Id = '7eo51BvzV-E16gBx3nnxfQ2';`
+$facturama->delete('Cfdi/' . $Id);
