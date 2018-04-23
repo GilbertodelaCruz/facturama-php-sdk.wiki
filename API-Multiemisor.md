@@ -23,66 +23,66 @@ Creacion de CFDI 3.3
 
  
 
-    $cfdi=[
-     "Folio"=>"100",
-            "Serie"=> "R",
-                "Currency"=> "MXN",
-                "ExpeditionPlace"=> "78116",
-                "PaymentConditions"=> "CREDITO A SIETE DIAS",
-                "CfdiType"=> "I",
-                "PaymentForm"=> "03",
-                "PaymentMethod"=> "PUE",
-                  "Issuer"=>[
-                    "FiscalRegime"=>"601",
-                    "Name"=>"Emisor SA de CV",
-                    "Rfc"=> "AAA010101AAA"
+            $cfdi=[
+     'Folio'=>'100',
+            'Serie'=> 'R',
+                'Currency'=> 'MXN',
+                'ExpeditionPlace'=> '78116',
+                'PaymentConditions'=> 'CREDITO A SIETE DIAS',
+                'CfdiType'=> 'I',
+                'PaymentForm'=> '03',
+                'PaymentMethod'=> 'PUE',
+                  'Issuer'=>[
+                    'FiscalRegime'=>'601',
+                    'Name'=>'Emisor SA de CV',
+                    'Rfc'=> 'AAA010101AAA'
                     ],
-                "Receiver"=>[
-                    "Rfc"=>"RSS2202108U5",
-                    "Name"=>"RADIAL SOFTWARE SOLUTIONS",
-                    "CfdiUse"=> "P01"
+                'Receiver'=>[
+                    'Rfc'=>'RSS2202108U5',
+                    'Name'=>'RADIAL SOFTWARE SOLUTIONS',
+                    'CfdiUse'=> 'P01'
                     ],
-               "Items"=> [
+               'Items'=> [
                 [
-                    "ProductCode"=> "10101504",
-                    "IdentificationNumber"=> "EDL",
-                    "Description"=> "Estudios de viabilidad",
-                    "Unit"=> "NO APLICA",
-                    "UnitCode"=> "MTS",
-                    "UnitPrice"=> 50.0,
-                    "Quantity"=> 2.0,
-                    "Subtotal"=> 100.0,
-                    "Taxes"=> [
+                    'ProductCode'=> '10101504',
+                    'IdentificationNumber'=> 'EDL',
+                    'Description'=> 'Estudios de viabilidad',
+                    'Unit'=> 'NO APLICA',
+                    'UnitCode'=> 'MTS',
+                    'UnitPrice'=> 50.0,
+                    'Quantity'=> 2.0,
+                    'Subtotal'=> 100.0,
+                    'Taxes'=> [
                     [
-                        "Total"=> 16.0,
-                        "Name"=> "IVA",
-                        "Base"=> 100.0,
-                        "Rate"=> 0.16,
-                        "IsRetention"=> false
+                        'Total'=> 16.0,
+                        'Name'=> 'IVA',
+                        'Base'=> 100.0,
+                        'Rate'=> 0.16,
+                        'IsRetention'=> false
                     ]
                   ],
-                    "Total"=> 116.0
+                    'Total'=> 116.0
                 ],
                 [
-                    "ProductCode"=> "10101504",
-                    "IdentificationNumber"=> "001",
-                    "Description"=> "SERVICIO DE COLOCACION",
-                    "Unit"=> "NO APLICA",
-                    "UnitCode"=> "E49",
-                    "UnitPrice"=> 100.0,
-                    "Quantity"=> 15.0,
-                    "Subtotal"=> 1500.0,
-                    "Discount"=> 0.0,
-                    "Taxes"=> [
+                    'ProductCode'=> '10101504',
+                    'IdentificationNumber'=> '001',
+                    'Description'=> 'SERVICIO DE COLOCACION',
+                    'Unit'=> 'NO APLICA',
+                    'UnitCode'=> 'E49',
+                    'UnitPrice'=> 100.0,
+                    'Quantity'=> 15.0,
+                    'Subtotal'=> 1500.0,
+                    'Discount'=> 0.0,
+                    'Taxes'=> [
                     [
-                        "Total"=> 240.0,
-                        "Name"=> "IVA",
-                        "Base"=> 1500.0,
-                        "Rate"=> 0.16,
-                        "IsRetention"=> false
+                        'Total'=> 240.0,
+                        'Name'=> 'IVA',
+                        'Base'=> 1500.0,
+                        'Rate'=> 0.16,
+                        'IsRetention'=> false
                     ]
                   ],
-                    "Total"=> 1740.0
+                    'Total'=> 1740.0
                 ]
               ]
             ];
