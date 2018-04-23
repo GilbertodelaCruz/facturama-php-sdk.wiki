@@ -1,3 +1,4 @@
+
 Creación de CFDI 3.3
    
     $cfdi=[
@@ -62,34 +63,34 @@ Creación de CFDI 3.3
 
 Cancelación 
 
-       $CfdiId = '7eo51BvzV-E16gBx3nnxfQ2';
-       $facturama->delete('Cfdi/' . $CfdiId);   
+    $CfdiId = '7eo51BvzV-E16gBx3nnxfQ2';
+    $facturama->delete('Cfdi/' . $CfdiId);   
 
  
 Descarga en el formato deseado xml, html ó pdf
 
-    $format=‘pdf’;
-    $type=‘issued’;
-    $id=‘73G0Blkp0ro1V_XDNEsw3g2’;
+    $format='pdf';
+    $type='issued';
+    $id='73G0Blkp0ro1V_XDNEsw3g2';
     $params = [$format,$type,$id];
 
     $facturama->get('Cfdi', $params);
 
 Consulta tus facturas en cualquier momento mediante una palabra clave ó algun atributo en específico
 
-    $type=‘issued’;
-    $keyword=‘LAN7008173R5’;
-    $status=‘all’;
+    $type='issued';
+    $keyword='LAN7008173R5';
+    $status='all';
     $params = [$type,$keyword,$status];
 
     $facturama->get('Cfdi', $params);
 
 Envia tu CFDI por Email
 
-    $cfdiType=‘issued’;
-    $cfdiID=‘LAN7008173R5’;
-    $email=‘correo@gmail.com’;
-    $subject=‘’;
+    $cfdiType='issued';
+    $cfdiID='LAN7008173R5';
+    $email='correo@gmail.com';
+    $subject='';
     $params = [$cfdiType,$cfdiID,$email];
 
     $facturama->post('Cfdi', $params);
