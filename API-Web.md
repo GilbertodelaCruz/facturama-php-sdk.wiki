@@ -62,8 +62,8 @@ Creación de CFDI 3.3
 
 Cancelación 
 
-       $Id = '7eo51BvzV-E16gBx3nnxfQ2';
-       $facturama->delete('Cfdi/' . $Id);   
+       $CfdiId = '7eo51BvzV-E16gBx3nnxfQ2';
+       $facturama->delete('Cfdi/' . $CfdiId);   
 
  
 Descarga en el formato deseado xml, html ó pdf
