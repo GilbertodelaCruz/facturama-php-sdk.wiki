@@ -13,7 +13,7 @@ Cargar un CSD
     $facturama->post('Csds', $params);
 Eliminar CSD
 
-    $Rfc=‘aaa010101aaa’;
+    $Rfc='AAA010101AAA';
     $facturama->delete('Csds/' . $Rfc);
 ## CFDI 3.3
 
