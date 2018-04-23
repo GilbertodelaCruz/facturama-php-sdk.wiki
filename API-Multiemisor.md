@@ -101,3 +101,5 @@ Descarga en el formato deseado xml, html ó pdf
     $facturama->get('Cfdi', $params);
 
 Consultar facturas creadas
+
+    $facturama->get('Cfdi',‘Expresion en software’ );
